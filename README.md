@@ -1,3 +1,8 @@
+> **This project has moved.** It now lives in
+> [qzhlmka/big-caring-group-assessment](https://github.com/qzhlmka/big-caring-group-assessment/tree/main/npra-monitor)
+> together with the other part of the assessment, served as one site with a tab for each
+> (`./run.sh`). This repository is kept for reference and is no longer updated.
+
 # NPRA new-product monitor
 
 Collects the monthly "Senarai Produk" PDFs from NPRA's
